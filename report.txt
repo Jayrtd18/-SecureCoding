@@ -1,0 +1,20 @@
+Project: Secure Coding Review
+
+1. Overview:
+This project analyzes a vulnerable login system and improves its security.
+
+2. Vulnerabilities Found:
+- SQL Injection vulnerability
+- Plain text password storage
+- No input validation
+
+3. Risk Impact:
+Attackers can bypass authentication and steal user data.
+
+4. Fixes Implemented:
+- Used parameterized queries
+- Implemented password hashing
+- Improved input handling
+
+5. Conclusion:
+Secure coding practices are essential to prevent cyber attacks.
